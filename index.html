@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORNE — Clothing, Considered</title>
+<meta name="description" content="ORNE is a considered clothing label — durable knitwear, denim and leather goods, made to be worn for years, not seasons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../Css/orne.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header id="siteHeader">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo">
+      <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="30" cy="30" r="28" stroke="#4E6FA8" stroke-width="1.2"/>
+        <path d="M12 30c0-9 8-16 18-16" stroke="#B15A3A" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 5"/>
+        <path d="M30 14c9 0 16 7 16 16s-7 16-16 16" stroke="#4E6FA8" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="30" cy="30" r="5.5" fill="#B15A3A"/>
+      </svg>
+      <span class="logo-word">Orne</span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#craft">Craft</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#join">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="#shop" class="btn btn-ghost">Size Guide</a>
+      <a href="#shop" class="btn btn-primary">Shop the Edit</a>
+      <button class="burger" id="burgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="mobileMenu" style="position:fixed;inset:0;background:#15130F;z-index:99;display:none;flex-direction:column;align-items:center;justify-content:center;gap:28px;">
+  <a href="#craft" class="mnav" style="color:#F6F1E7;font-family:'Instrument Serif';font-style:italic;font-size:28px;">Craft</a>
+  <a href="#shop" class="mnav" style="color:#F6F1E7;font-family:'Instrument Serif';font-style:italic;font-size:28px;">Shop</a>
+  <a href="#lookbook" class="mnav" style="color:#F6F1E7;font-family:'Instrument Serif';font-style:italic;font-size:28px;">Lookbook</a>
+  <a href="#join" class="mnav btn btn-primary" style="font-size:15px;font-style:normal;">Contact Us</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <svg class="hero-thread" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="stitch" width="70" height="70" patternUnits="userSpaceOnUse">
+        <path d="M0 35 Q17.5 15 35 35 T70 35" fill="none" stroke="#4E6FA8" stroke-opacity="0.06" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#stitch)"/>
+  </svg>
+
+  <div class="wrap hero-inner">
+    <div class="hero-copy reveal is-visible">
+      <span class="eyebrow">Considered Clothing · Since 2016</span>
+      <h1>Clothing that<br>earns its <span>keep.</span></h1>
+      <p class="lede">Durable knitwear, raw denim and leather goods built to be worn for years — not a season. No drops, no rush, just fewer, better pieces.</p>
+      <div class="hero-actions">
+        <a href="#shop" class="btn btn-primary">Shop the Edit</a>
+        <a href="#craft" class="btn btn-ghost">Our Craft</a>
+      </div>
+      <div class="hero-meta">
+        <div><div class="num">8yr</div><div class="label">Avg. garment lifespan</div></div>
+        <div><div class="num">100%</div><div class="label">Natural fibers</div></div>
+        <div><div class="num">30</div><div class="label">Pieces per collection</div></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="heroVisual">
+      <div class="spotlight-cone"></div>
+      <div class="garment-card" id="garmentCard">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Green_Aran_Sweater.JPG?width=600" alt="Chunky Aran knit sweater">
+        <span class="garment-tag">The Aran Pullover</span>
+      </div>
+      <div class="turn-base">
+        <svg viewBox="0 0 340 110">
+          <ellipse cx="170" cy="55" rx="160" ry="30" fill="rgba(246,241,231,0.05)"/>
+          <g class="turn-ring">
+            <ellipse cx="170" cy="55" rx="150" ry="26" fill="none" stroke="#B15A3A" stroke-width="1" stroke-dasharray="3 9" opacity="0.6"/>
+          </g>
+        </svg>
+      </div>
+      <img class="accessory-chip chip-1" src="https://commons.wikimedia.org/wiki/Special:FilePath/Leather_handbag_by_Les_cuirs_d%27Agathe_(DSC07738).jpg?width=200" alt="Leather tote bag">
+      <img class="accessory-chip chip-2" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pair_of_Brown_Shoes_(1).jpg?width=200" alt="Pair of brown leather shoes">
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>SCROLL</span><span class="line"></span></div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Free Delivery Within Lagos &nbsp;•&nbsp; Bank Transfer Accepted &nbsp;•&nbsp; Made to Last, Not to Trend &nbsp;•&nbsp; New Edit Every Quarter &nbsp;•&nbsp;</span>
+    <span>Free Delivery Within Lagos &nbsp;•&nbsp; Bank Transfer Accepted &nbsp;•&nbsp; Made to Last, Not to Trend &nbsp;•&nbsp; New Edit Every Quarter &nbsp;•&nbsp;</span>
+  </div>
+</div>
+
+<!-- CRAFT / ABOUT -->
+<section class="craft" id="craft">
+  <div class="wrap craft-grid">
+    <div class="craft-media reveal">
+      <div class="frame">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/An_example_of_waffle_fabric.jpeg?width=800" alt="Close-up of woven waffle fabric texture">
+      </div>
+      <div class="tag">
+        <div class="num">Est. 2016</div>
+        <div class="txt">Started with one wool cardigan and a waiting list. Still small on purpose.</div>
+      </div>
+    </div>
+    <div class="craft-copy reveal">
+      <span class="eyebrow">Our Craft</span>
+      <h2>Fewer pieces, worn longer.</h2>
+      <p>We don't chase seasons. Every ORNE piece is developed over months with small mills — mostly wool, cotton and full-grain leather — chosen because they age well, not because they're cheap to replace.</p>
+      <p>That means our racks are smaller than most labels, our prices reflect real cost, and our customers tend to buy one good coat instead of five that fall apart. That trade feels right to us.</p>
+      <div class="craft-facts">
+        <div><b>Small-batch</b>Under 200 units per style</div>
+        <div><b>Repair desk</b>Free mending for life</div>
+        <div><b>Traceable</b>Every mill named on the label</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="fold-divider" viewBox="0 0 1200 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="40" fill="#15130F"/>
+  <path d="M0 20 Q30 4 60 20 T120 20 T180 20 T240 20 T300 20 T360 20 T420 20 T480 20 T540 20 T600 20 T660 20 T720 20 T780 20 T840 20 T900 20 T960 20 T1020 20 T1080 20 T1140 20 T1200 20" stroke="#4E6FA8" stroke-width="1.2" fill="none" opacity="0.5"/>
+  <path d="M0 28 Q30 36 60 28 T120 28 T180 28 T240 28 T300 28 T360 28 T420 28 T480 28 T540 28 T600 28 T660 28 T720 28 T780 28 T840 28 T900 28 T960 28 T1020 28 T1080 28 T1140 28 T1200 28" stroke="#B15A3A" stroke-width="1.2" fill="none" opacity="0.5"/>
+</svg>
+
+<!-- SHOP -->
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="section-head on-dark reveal">
+      <span class="eyebrow">The Current Edit</span>
+      <h2>Six pieces to build around.</h2>
+      <p>Everything ships with a care card and our repair-desk guarantee.</p>
+    </div>
+
+    <div class="shop-tabs">
+      <button class="shop-tab active" data-tab="all">All</button>
+      <button class="shop-tab" data-tab="outer">Outerwear</button>
+      <button class="shop-tab" data-tab="knit">Knitwear</button>
+      <button class="shop-tab" data-tab="acc">Accessories</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <div class="product-card" data-cat="outer">
+        <div class="product-inner">
+          <div class="product-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Denim_Jacket_(51079649933).jpg?width=600" alt="Classic denim jacket">
+            <span class="add-bag">Add to Bag</span>
+          </div>
+          <div class="product-body">
+            <div class="p-top"><h3>The Ninety-Two Jacket</h3><span class="price">₦42,000</span></div>
+            <p>Rigid selvedge denim, cut generous through the shoulder and built to soften with wear.</p>
+            <div class="swatches"><span class="swatch" style="background:#2c3d55;"></span><span class="swatch" style="background:#15130F;"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="knit">
+        <div class="product-inner">
+          <div class="product-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Green_Aran_Sweater.JPG?width=600" alt="Aran knit pullover">
+            <span class="add-bag">Add to Bag</span>
+          </div>
+          <div class="product-body">
+            <div class="p-top"><h3>The Aran Pullover</h3><span class="price">₦38,500</span></div>
+            <p>Heavyweight cable knit in undyed wool, hand-finished at the collar and cuffs.</p>
+            <div class="swatches"><span class="swatch" style="background:#5c6b4f;"></span><span class="swatch" style="background:#c9bfa4;"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="knit">
+        <div class="product-inner">
+          <div class="product-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aran_cardigan.jpg?width=600" alt="Wool cardigan">
+            <span class="add-bag">Add to Bag</span>
+          </div>
+          <div class="product-body">
+            <div class="p-top"><h3>Long Weekend Cardigan</h3><span class="price">₦35,000</span></div>
+            <p>An open-front cardigan in brushed wool, made for the transition seasons.</p>
+            <div class="swatches"><span class="swatch" style="background:#e8e2d3;"></span><span class="swatch" style="background:#8a7a5c;"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="acc">
+        <div class="product-inner">
+          <div class="product-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leather_handbag_by_Les_cuirs_d%27Agathe_(DSC07738).jpg?width=600" alt="Structured leather tote bag">
+            <span class="add-bag">Add to Bag</span>
+          </div>
+          <div class="product-body">
+            <div class="p-top"><h3>Structured Leather Tote</h3><span class="price">₦68,000</span></div>
+            <p>Full-grain leather that darkens with handling, sized for a laptop and a change of clothes.</p>
+            <div class="swatches"><span class="swatch" style="background:#5a3a26;"></span><span class="swatch" style="background:#15130F;"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="acc">
+        <div class="product-inner">
+          <div class="product-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pair_of_Brown_Shoes_(1).jpg?width=600" alt="Pair of brown leather loafers">
+            <span class="add-bag">Add to Bag</span>
+          </div>
+          <div class="product-body">
+            <div class="p-top"><h3>The Everyday Loafer</h3><span class="price">₦54,000</span></div>
+            <p>Goodyear-welted and built to be resoled, not replaced. Breaks in within a week.</p>
+            <div class="swatches"><span class="swatch" style="background:#5a3a26;"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="acc">
+        <div class="product-inner">
+          <div class="product-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Sneakers_(Unsplash).jpg?width=600" alt="Minimal court sneaker">
+            <span class="add-bag">Add to Bag</span>
+          </div>
+          <div class="product-body">
+            <div class="p-top"><h3>Court Sneaker, Bone</h3><span class="price">₦46,000</span></div>
+            <p>Undyed leather upper on a low-profile sole — the one shoe that goes with everything.</p>
+            <div class="swatches"><span class="swatch" style="background:#ece4d2;"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOOKBOOK -->
+<section class="lookbook" id="lookbook">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Lookbook</span>
+      <h2>Worn in, not worn out.</h2>
+    </div>
+    <div class="look-grid reveal-stagger">
+      <a href="#" data-label="The Aran Pullover"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Green_Aran_Sweater.JPG?width=700" alt="Aran knit sweater"></a>
+      <a href="#" data-label="Ninety-Two Jacket"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jean_jacket.jpg?width=500" alt="Denim jacket"></a>
+      <a href="#" data-label="Weekend Cardigan"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cardigan,_sweater.JPG?width=500" alt="Wool cardigan"></a>
+      <a href="#" data-label="Woven Detail"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/An_example_of_waffle_fabric.jpeg?width=600" alt="Waffle weave fabric texture"></a>
+      <a href="#" data-label="Structured Tote"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leather_handbag_by_Les_cuirs_d%27Agathe_(DSC07738).jpg?width=700" alt="Leather tote bag"></a>
+      <a href="#" data-label="Everyday Loafer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pair_of_Brown_Shoes_(1).jpg?width=500" alt="Brown leather loafers"></a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="wrap t-wrap reveal">
+    <div class="t-slide active">
+      <p class="t-quote">"Four winters in and the cardigan still looks better than the day I bought it. That's rare."</p>
+      <p class="t-who">— Amara O., Lagos</p>
+    </div>
+    <div class="t-slide">
+      <p class="t-quote">"The repair desk resoled my loafers for free, no questions. I've never gone back to fast fashion since."</p>
+      <p class="t-who">— Chidi N., Abuja</p>
+    </div>
+    <div class="t-slide">
+      <p class="t-quote">"I own six ORNE pieces and wear all six on rotation. That's the whole pitch, honestly."</p>
+      <p class="t-who">— Temi A., Lekki</p>
+    </div>
+    <div class="t-dots">
+      <button class="active" data-i="0"></button>
+      <button data-i="1"></button>
+      <button data-i="2"></button>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN / CONTACT -->
+<section class="join" id="join">
+  <div class="wrap join-grid">
+    <div class="join-info reveal">
+      <span class="eyebrow">Visit the Studio</span>
+      <h2 style="font-size:clamp(28px,3.4vw,38px);font-style:italic;line-height:1.15;">Try pieces on, or ask us anything before you buy.</h2>
+      <div class="hours">
+        <div class="hours-row"><span>Monday – Friday</span><b>10:00 AM – 7:00 PM</b></div>
+        <div class="hours-row"><span>Saturday</span><b>11:00 AM – 6:00 PM</b></div>
+        <div class="hours-row"><span>Sunday</span><b>Closed</b></div>
+      </div>
+      <div class="addr">
+        <b>Studio</b>
+        22 Kofo Abayomi Street, Victoria Island, Lagos<br>
+        +234 802 114 7730 · hello@orneclothing.com
+      </div>
+    </div>
+
+    <div class="form-card reveal">
+      <h3>Join the Atelier</h3>
+      <span class="sub">Early access to new editions, restocks, and studio visit slots.</span>
+      <form id="joinForm">
+        <div class="form-row">
+          <div class="field"><label for="jname">Full Name</label><input id="jname" type="text" placeholder="Amara Bello" required></div>
+          <div class="field"><label for="jemail">Email</label><input id="jemail" type="email" placeholder="you@email.com" required></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="jsize">Usual Size</label>
+            <select id="jsize"><option>XS</option><option selected>S</option><option>M</option><option>L</option><option>XL</option></select>
+          </div>
+          <div class="field"><label for="jinterest">Most Interested In</label>
+            <select id="jinterest"><option>Knitwear</option><option>Outerwear</option><option>Accessories</option><option>Everything</option></select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Join the Atelier</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <svg viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="25" stroke="#4E6FA8" stroke-width="2"/><path d="M15 27l7 7 15-15" stroke="#4E6FA8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h4>You're on the list.</h4>
+        <p>Look out for an email before our next edition drops.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="#4E6FA8" stroke-width="1.2"/><path d="M12 30c0-9 8-16 18-16" stroke="#B15A3A" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 5"/><path d="M30 14c9 0 16 7 16 16s-7 16-16 16" stroke="#4E6FA8" stroke-width="2" stroke-linecap="round"/><circle cx="30" cy="30" r="5.5" fill="#B15A3A"/></svg>
+          <span class="logo-word">Orne</span>
+        </a>
+        <p>A small, considered clothing label out of Victoria Island — durable knitwear, denim and leather, made to outlast the trend cycle.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M9 17c1-3 1.5-6 2-9m2 0c2.5 0 4 1.5 4 3.5 0 2.5-1.5 4.5-3.5 4.5-1 0-1.5-.5-2-1"/></svg></a>
+          <a href="#" aria-label="Threads"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M8 8c0-2 1.5-3 4-3s4 1.5 4 3.5-1.5 3-3.5 3.5c2 .3 4 1.5 4 4s-2 4.5-5 4.5-5-1.5-5-4"/></svg></a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="#shop">Outerwear</a></li>
+          <li><a href="#shop">Knitwear</a></li>
+          <li><a href="#shop">Accessories</a></li>
+          <li><a href="#shop">Size Guide</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#craft">Our Craft</a></li>
+          <li><a href="#lookbook">Lookbook</a></li>
+          <li><a href="#join">Visit Us</a></li>
+          <li><a href="#join">Repairs</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h5>Stay in the loop</h5>
+        <p>New editions, restocks, and the occasional studio sale.</p>
+        <div class="newsletter">
+          <input type="email" placeholder="your@email.com">
+          <button id="newsletterBtn">Join</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> ORNE Clothing. All rights reserved.</p>
+      <div class="credits"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// NAV
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40), { passive:true });
+const burger = document.getElementById('burgerBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+burger.addEventListener('click', () => { mobileMenu.style.display = mobileMenu.style.display === 'flex' ? 'none' : 'flex'; });
+document.querySelectorAll('.mnav').forEach(a => a.addEventListener('click', () => mobileMenu.style.display = 'none'));
+
+// REVEAL ON SCROLL
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); } });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => io.observe(el));
+
+// HERO GARMENT — mouse-driven 3D tilt
+const garment = document.getElementById('garmentCard');
+const heroVisual = document.getElementById('heroVisual');
+if (window.matchMedia('(pointer:fine)').matches) {
+  heroVisual.addEventListener('mousemove', (e) => {
+    const rect = heroVisual.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    garment.style.transform = `rotateY(${x * 16}deg) rotateX(${-y * 12}deg)`;
+  });
+  heroVisual.addEventListener('mouseleave', () => { garment.style.transform = ''; });
+}
+
+// PRODUCT CARDS — 3D tilt
+document.querySelectorAll('.product-card').forEach(card => {
+  const inner = card.querySelector('.product-inner');
+  card.addEventListener('mousemove', (e) => {
+    const rect = card.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    inner.style.transform = `rotateY(${x * 9}deg) rotateX(${-y * 9}deg) translateY(-4px)`;
+  });
+  card.addEventListener('mouseleave', () => { inner.style.transform = ''; });
+});
+
+// SHOP TABS (filter)
+const productCards = document.querySelectorAll('.product-card');
+document.querySelectorAll('.shop-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.shop-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const cat = tab.dataset.tab;
+    productCards.forEach(card => {
+      card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+    });
+  });
+});
+
+// TESTIMONIAL CAROUSEL
+const slides = document.querySelectorAll('.t-slide');
+const dots = document.querySelectorAll('.t-dots button');
+let tIndex = 0;
+function showSlide(i){ slides.forEach(s=>s.classList.remove('active')); dots.forEach(d=>d.classList.remove('active')); slides[i].classList.add('active'); dots[i].classList.add('active'); tIndex = i; }
+dots.forEach(d => d.addEventListener('click', () => showSlide(parseInt(d.dataset.i))));
+setInterval(() => showSlide((tIndex + 1) % slides.length), 5500);
+
+// JOIN FORM
+const joinForm = document.getElementById('joinForm');
+const formSuccess = document.getElementById('formSuccess');
+joinForm.addEventListener('submit', (e) => { e.preventDefault(); joinForm.style.display = 'none'; formSuccess.classList.add('show'); });
+
+// NEWSLETTER
+document.getElementById('newsletterBtn').addEventListener('click', (e) => {
+  e.preventDefault();
+  const input = document.querySelector('.newsletter input');
+  if (input.value.includes('@')) { input.value = "Thanks — you're in!"; input.disabled = true; }
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
